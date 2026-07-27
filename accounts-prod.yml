@@ -2,7 +2,7 @@ build:
   version: "3.0"
 
 accounts:
-  message: "Welcome to EazyBank accounts related PRODUCTION APIs"
+  message: "Welcome to EazyBank accounts related PROD APIs"
   contactDetails:
     name: "Aishwarya Roy - Prod Lead"
     email: "{cipher}1deffa55cf4ffe6d47aaefe5d0b28cc12aa2872ea524655667d33ffca6801ef60e00adea8a876969db63fe8664a4e38f"
